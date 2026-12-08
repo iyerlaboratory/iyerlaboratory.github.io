@@ -789,7 +789,7 @@ def build_resources():
 # Lab-built tools: (title, description, link, link label, image or None, alt)
 TOOLS = [
     ("Zebrafish ncRNA Browser",
-     "A browser for non-coding RNA genes in three zebrafish genome assemblies: GRCz11, GRCz12tu, and the AB strain. Pick a gene to see where it sits in the genome, its sequence, Cas9 guides and morpholinos to target it, its predicted secondary structure, its expression in single-cell data, and matching human ncRNAs.",
+     "Our student Tomás Rodríguez Specker designed and built this browser for non-coding RNA genes in three zebrafish genome assemblies: GRCz11, GRCz12tu, and the AB strain. Pick a gene to see where it sits in the genome, its sequence, Cas9 guides and morpholinos to target it, its predicted secondary structure, its expression in single-cell data, and matching human ncRNAs.",
      "ncrna/", "Open the browser", None, ""),
 ]
 
