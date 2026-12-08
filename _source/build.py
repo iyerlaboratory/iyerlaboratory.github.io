@@ -31,7 +31,7 @@ PEOPLE = [
          bio=["Harini grew up in India and majored in microbiology, which led to her first foray into research in AstraZeneca’s tuberculosis drug discovery program. She began her Ph.D. at the University of Illinois at Urbana-Champaign intending to study microbiology, but after hearing Phil Newmark, who became her graduate advisor, give a talk on planarians, she fell in love with these flatworms and their remarkable ability to regenerate. Her graduate thesis defined the functions of genes involved in germline stem cell self-renewal and maintenance in planarians and their parasitic cousins, the schistosomes.",
               "Her fascination with regeneration drew Harini to zebrafish, and she joined Will Talbot’s lab at Stanford, initially to study remyelination. Fortuitously, her experiments led her to the fascinating biology of microglia and the importance of lysosomal pathways in these critical neuroimmune cells. In building her own research program, she turned to the cross talk between the nervous and immune systems, using zebrafish and cavefish to study how microglia and macrophages build and maintain the brain and body across evolution, development, and aging.",
               "Outside the lab, Harini loves spending time with her dog, Arya, listening to way too many podcasts, and reading fiction."]),
-    dict(id="emilio-mendez-scolari", name="Emilio Méndez Scolari", role="Graduate Student", joined="January 2025",
+    dict(id="emilio-mendez-scolari", name="Emilio Méndez Scolari", role="Graduate Student", honor="Fulbright Scholar", joined="January 2025",
          email="em101@rice.edu", photo=img("2025/02/Emilio-Scolari-07-975x1030.jpg"), links=[],
          bio=["Emilio was born in Pirayú, a small city in the Paraguayan countryside. He earned his BSc in Biochemistry and MSc in Biological Chemical Sciences at the Facultad de Ciencias Químicas of the Universidad Nacional de Asunción (FCQ-UNA). His master’s research in the Biotechnology Department focused on engineering a recombinant M13 phage to carry an immunogenic peptide from the foot-and-mouth disease virus (FMDV) for vaccine development. He later studied the antiviral activity of natural extracts against HSV-1. Despite his strong interest in phage and virus research, his next goal was to pursue his passion for neuroscience. To achieve this goal, he obtained the Fulbright–CAL scholarship to pursue a PhD in the USA. In 2025, he joined the Iyer Laboratory as a PhD student in the Biochemistry and Cell Biology program within the BioSciences Department at Rice University.",
               "In his free time, he enjoys playing the electric guitar, watching movies, going to concerts, and engaging in sports such as running, soccer, biking, and hiking."]),
@@ -40,7 +40,7 @@ PEOPLE = [
          bio=["Tanushree grew up in West Bengal, India—a state renowned for its UNESCO-recognized Durga Puja festival celebrating the goddess Durga over ten days. She earned her B.Sc. in Biochemistry from the University of Calcutta and her M.Sc. in Biochemistry from Banaras Hindu University. At the Department of Biophysics and Structural Genomics, Saha Institute of Nuclear Physics (SINP), Kolkata, her research focused on identifying organelle-specific cancer biomarkers for early diagnosis.",
               "Over time, Tanushree explored various career paths, including serving as a Teacher and Administrator. Yet, she always felt a deep connection to research. To reconnect with her scientific roots, she joined the Iyer Lab as a Research Technician in 2026.",
               "In her free time, she loves painting, cooking, crafting, planting, and traveling."]),
-    dict(id="brandon-martz", name="Brandon Martz", role="Undergraduate Student", joined="January 2026",
+    dict(id="brandon-martz", name="Brandon Martz", role="BS-MS-PhD Student", joined="January 2026",
          email="bm80@rice.edu", photo=img("2026/01/Brandon_website-1030x1030.jpg"), links=[],
          bio=["Brandon was born and raised in Tucson, Arizona. He is a third-year undergraduate majoring in Chemistry and Biosciences. His research work began in the Tour lab, where he assayed the activity of novel antimicrobial molecules against clinical bacterial pathogens. To pursue an interest in neuroscience and psychiatric disorders, Brandon joined the Iyer lab in 2026 as an undergraduate researcher.",
               "In his free time, Brandon runs track and cross country for Rice University, reads non-fiction, and enjoys music and being outdoors."]),
@@ -262,7 +262,7 @@ def page(filename, title, body, desc, current=None):
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&amp;family=Lato:ital,wght@0,400;0,700;0,900;1,400&amp;family=Patrick+Hand&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=17">
+  <link rel="stylesheet" href="assets/css/style.css?v=18">
   <script src="assets/js/site.js?v=4" defer></script>
 </head>
 <body>
@@ -683,7 +683,7 @@ def build_team():
         cards.append(f"""        <article class="member" id="{p['id']}">
           <img src="{p['photo']}" alt="{p['name']}" loading="lazy">
           <h3>{p['name']}</h3>
-          <p class="member-role">{p['role']}</p>
+          <p class="member-role">{p['role']}</p>{f'{chr(10)}          <p class="member-honor">{p["honor"]}</p>' if p.get("honor") else ""}
         </article>""")
     body = f"""    <div class="page-head">
       <div class="wrap">

@@ -590,3 +590,4 @@ p, .lede, .serif-lede, .news-item h3, .card p { text-wrap: pretty; }
 .tool .model-body p { margin-bottom: 18px; }
 .tool .more { margin-top: auto; }
 .tool .soon { margin-top: auto; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.member-honor { margin: 4px 0 0; font-family: var(--serif); font-style: italic; font-size: 17px; color: var(--navy); }
