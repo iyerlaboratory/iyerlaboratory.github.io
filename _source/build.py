@@ -48,7 +48,7 @@ PEOPLE = [
          email="bm80@rice.edu", photo=img("2026/01/Brandon_website-1030x1030.jpg"), links=[],
          bio=["Brandon was born and raised in Tucson, Arizona. He is a third-year undergraduate majoring in Chemistry and Biosciences. His research work began in the Tour lab, where he assayed the activity of novel antimicrobial molecules against clinical bacterial pathogens. To pursue an interest in neuroscience and psychiatric disorders, Brandon joined the Iyer lab in 2026 as an undergraduate researcher.",
               "In his free time, Brandon runs track and cross country for Rice University, reads non-fiction, and enjoys music and being outdoors."]),
-    dict(id="harriet", name="Harriet", role="Undergraduate Student", joined="", email=None, photo=img("team/harriet.jpg"), links=[], bio=[]),
+    dict(id="harriet-shapiro", name="Harriet Shapiro", role="Undergraduate Student", joined="", email=None, photo=img("team/harriet.jpg"), links=[], bio=[]),
     dict(id="arya", name="Arya", role="Lab Dog", joined="January 2024", email=None,
          photo=img("2024/01/Arya.jpg"), links=[],
          bio=["Arya was born in St. Louis, Missouri, and adopted in 2014 as a tiny four-month-old puppy. Since then, she has listened to her mom give countless practice talks and has snoozed through them all. She believes everyone she meets is her best friend, a theory that has yet to be proven wrong.",
