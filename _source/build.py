@@ -59,15 +59,15 @@ PEOPLE = [
 PREPRINTS = [
     dict(year=2026, title="A comparative brain atlas of Mexican cavefish identifies naturally-occurring changes in cellular composition and gene expression",
          authors="Gallman, K., Ricemeyer, E., Rastogi, A., X. M., <b>Mendez Scolari, E.</b>, Duboue, E.R., Rohner, N., <b>Iyer, H.</b>, Warren, W.C., Keene, A.C.",
-         venue="<i>bioRxiv</i> (2026)", doi="10.64898/2026.05.12.723532", pmid=None, pdf=None),
+         venue="<i>bioRxiv</i> (2026)", doi="10.64898/2026.05.12.723532", pmid=None, pdf="https://www.biorxiv.org/content/10.64898/2026.05.12.723532.full.pdf"),
 ]
 SELECTED = [
     dict(year=2026, title="Evolved differences in microglial cell biology between surface and cave populations of <i>Astyanax mexicanus</i>",
          authors="<b>Mendez Scolari, E.</b>, Rastogi, A., <b>Amanyi, O.K.</b>, Duboue, E.R., Keene, A.C., <b>Iyer, H.</b>",
-         venue="<i>J. Exp. Biol.</i> 229(21): jeb252665", doi="10.1242/jeb.252665", pmid=None, pdf=None),
+         venue="<i>J. Exp. Biol.</i> 229(21): jeb252665", doi="10.1242/jeb.252665", pmid="42852488", pdf=img("2026/12/Mendez-Scolari_2026_JEB.pdf")),
     dict(year=2025, title="Systems Neuroimmunology: Current Bottlenecks, Research Priorities and Future Directions",
          authors="<b>Iyer, H.</b>, Benoist, C., Bilbo, S.D., Boulanger, L.M., Burton, M.D., Daniels, B.P., Deczkowska, A., Flajnik, M.F., Gareau, M.G., Grace, P.M., Irazoqui, J.E., Reynolds, T.L., Rosi, S., Salinas, I., Schaefer, A., Sokol, C.L., Williams, D.W., Klein, R.S.",
-         venue="<i>Nat. Immunol.</i> 26(3):325–329", doi="10.1038/s41590-025-02092-z", pmid="39939753", pdf=None),
+         venue="<i>Nat. Immunol.</i> 26(3):325–329", doi="10.1038/s41590-025-02092-z", pmid="39939753", pdf=img("2026/12/Iyer_2025_NatImmunol.pdf")),
     dict(year=2024, title="Chloride transporter ClC-7 is essential for phagocytic clearance by microglia",
          authors="<b>Iyer, H.</b>, Talbot, W.S.", venue="<i>J. Cell Sci.</i> 137(4): jcs261616",
          doi="10.1242/jcs.261616", pmid="38294065", pdf=img("2024/03/Iyer_JCS.pdf")),
