@@ -17,6 +17,7 @@ def img(path):
 NAV = [
     ("research.html", "Research"),
     ("publications.html", "Publications"),
+    ("tools.html", "Tools"),
     ("team.html", "Team"),
     ("news.html", "News"),
     ("resources.html", "Resources"),
@@ -27,9 +28,9 @@ PEOPLE = [
          email="iyer@rice.edu", photo=img("2024/02/Harini-Iyer.png"),
          links=[                ("PubMed", "https://www.ncbi.nlm.nih.gov/myncbi/1RA2Njff4B9Qc/bibliography/public/"),
                 ("CV", img("2024/01/Iyer_CV_Jun2025.pdf"))],
-         bio=["Harini grew up in India and studied microbiology. Her first taste of research came in AstraZeneca’s drug discovery program. She began her Ph.D. at the University of Illinois Urbana-Champaign intending to stay in microbiology, until a talk on planarians by Phil Newmark changed her plans. She joined his lab and spent her Ph.D. working out how germline stem cells sustain themselves in these regenerating flatworms and in their parasitic relatives, the schistosomes.",
-              "Regeneration took her next to zebrafish, in Will Talbot’s lab at Stanford, where she set out to study how the nervous system rebuilds myelin. The experiments pointed somewhere else: to microglia, the brain’s resident immune cells, and to the lysosomal pathways they depend on. That detour became the foundation of her lab at Rice, which studies how neuroimmune signaling shapes neurodevelopmental and neurodegenerative disorders.",
-              "Outside the lab, Harini spends time with her dog, Arya, listens to far too many podcasts, and reads fiction."]),
+         bio=["Harini grew up in India and majored in microbiology, which led to her first foray into research in AstraZeneca’s tuberculosis drug discovery program. She began her Ph.D. at the University of Illinois at Urbana-Champaign intending to study microbiology, but after hearing Phil Newmark, who became her graduate advisor, give a talk on planarians, she fell in love with these flatworms and their remarkable ability to regenerate. Her graduate thesis defined the functions of genes involved in germline stem cell self-renewal and maintenance in planarians and their parasitic cousins, the schistosomes.",
+              "Her fascination with regeneration drew Harini to zebrafish, and she joined Will Talbot’s lab at Stanford, initially to study remyelination. Fortuitously, her experiments led her to the fascinating biology of microglia and the importance of lysosomal pathways in these critical neuroimmune cells. In building her own research program, she turned to the cross talk between the nervous and immune systems, using zebrafish and cavefish to study how microglia and macrophages build and maintain the brain and body across evolution, development, and aging.",
+              "Outside the lab, Harini loves spending time with her dog, Arya, listening to way too many podcasts, and reading fiction."]),
     dict(id="emilio-mendez-scolari", name="Emilio Méndez Scolari", role="Graduate Student", joined="January 2025",
          email="em101@rice.edu", photo=img("2025/02/Emilio-Scolari-07-975x1030.jpg"), links=[],
          bio=["Emilio was born in Pirayú, a small city in the Paraguayan countryside. He earned his BSc in Biochemistry and MSc in Biological Chemical Sciences at the Facultad de Ciencias Químicas of the Universidad Nacional de Asunción (FCQ-UNA). His master’s research in the Biotechnology Department focused on engineering a recombinant M13 phage to carry an immunogenic peptide from the foot-and-mouth disease virus (FMDV) for vaccine development. He later studied the antiviral activity of natural extracts against HSV-1. Despite his strong interest in phage and virus research, his next goal was to pursue his passion for neuroscience. To achieve this goal, he obtained the Fulbright–CAL scholarship to pursue a PhD in the USA. In 2025, he joined the Iyer Laboratory as a PhD student in the Biochemistry and Cell Biology program within the BioSciences Department at Rice University.",
@@ -45,8 +46,8 @@ PEOPLE = [
               "In his free time, Brandon runs track and cross country for Rice University, reads non-fiction, and enjoys music and being outdoors."]),
     dict(id="arya", name="Arya", role="Lab Dog", joined="January 2024", email=None,
          photo=img("2024/01/Arya.jpg"), links=[],
-         bio=["Arya was born in St. Louis, Missouri, and adopted in 2014 when she was just a tiny four-month-old puppy. Since then she has listened to her mom give many practice talks, and she snoozes through them all. She thinks everyone she meets is her best friend, and this theory has not been proven false to date.",
-              "Outside of the lab, Arya loves to nap, go on long hikes and walks, and thinks playing fetch is lame."]),
+         bio=["Arya was born in St. Louis, Missouri, and adopted in 2014 as a tiny four-month-old puppy. Since then, she has listened to her mom give countless practice talks and has snoozed through them all. She believes everyone she meets is her best friend, a theory that has yet to be proven wrong.",
+              "Outside the lab, Arya loves naps, long hikes, and walks. She thinks fetch is lame."]),
 ]
 
 # Publications. Lab members are wrapped in <b>.
@@ -58,7 +59,7 @@ PREPRINTS = [
 SELECTED = [
     dict(year=2026, title="Evolved differences in microglial cell biology between surface and cave populations of <i>Astyanax mexicanus</i>",
          authors="<b>Mendez Scolari, E.</b>, Rastogi, A., <b>Amanyi, O.K.</b>, Duboue, E.R., Keene, A.C., <b>Iyer, H.</b>",
-         venue="<i>J. Exp. Biol.</i> (2026), accepted manuscript", doi="10.1242/jeb.252665", pmid=None, pdf=None),
+         venue="<i>J. Exp. Biol.</i> 229(21): jeb252665", doi="10.1242/jeb.252665", pmid=None, pdf=None),
     dict(year=2025, title="Systems Neuroimmunology: Current Bottlenecks, Research Priorities and Future Directions",
          authors="<b>Iyer, H.</b>, Benoist, C., Bilbo, S.D., Boulanger, L.M., Burton, M.D., Daniels, B.P., Deczkowska, A., Flajnik, M.F., Gareau, M.G., Grace, P.M., Irazoqui, J.E., Reynolds, T.L., Rosi, S., Salinas, I., Schaefer, A., Sokol, C.L., Williams, D.W., Klein, R.S.",
          venue="<i>Nat. Immunol.</i> 26(3):325–329", doi="10.1038/s41590-025-02092-z", pmid="39939753", pdf=None),
@@ -106,6 +107,7 @@ OTHER = [
 ]
 
 NEWS = [
+    dict(date='2026-11-16', tag='Celebration', text='Danny buys his first beer in Valhalla (where he is carded!), and we celebrate his 21st birthday with some delicious Chez Kobayashi Pastries.', thumb='', full=''),
     dict(date='2026-10-17', tag='Conference', text='Harini co-organizes the Aquatic Models of Human Disease conference at the Marine Biological Laboratory in Woods Hole. And it was a huge success!', thumb='', full=''),
     dict(date='2026-10-10', tag='Lab life', text='Tanushree organizes the Mantra Pearland Durga Puja, and we join her for a night of music, dance, and festive food.', thumb='', full=''),
     dict(date='2026-10-08', tag='Milestone', text='We raise a glass to Emilio’s first paper, accepted in the <i>Journal of Experimental Biology</i>!', thumb='', full=''),
@@ -255,11 +257,12 @@ def page(filename, title, body, desc, current=None):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{full_title}</title>
   <meta name="description" content="{desc}">
+  <link rel="canonical" href="https://iyerlaboratory.org/{'' if filename == 'index.html' else filename}">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&amp;family=Lato:ital,wght@0,400;0,700;0,900;1,400&amp;family=Patrick+Hand&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=13">
+  <link rel="stylesheet" href="assets/css/style.css?v=16">
   <script src="assets/js/site.js?v=4" defer></script>
 </head>
 <body>
@@ -302,6 +305,7 @@ def page(filename, title, body, desc, current=None):
           <ul>
             <li><a href="research.html">Research</a></li>
             <li><a href="publications.html">Publications</a></li>
+            <li><a href="tools.html">Tools</a></li>
             <li><a href="team.html">Team</a></li>
             <li><a href="news.html">News</a></li>
             <li><a href="resources.html">Resources</a></li>
@@ -556,7 +560,7 @@ def build_research():
             "Microglia are the only resident immune cells of the brain parenchyma, and they are involved in nearly every neurological disorder. Yet research has long centered on neurons, leaving open how microglia shape, protect, and sometimes damage the brain. Because microglia are long-lived, self-renewing, and cannot be replaced by healthy cells from the blood, a change in their state early in life can permanently alter brain wiring.",
             "The role of microglia is especially understudied in pediatric conditions. For example, in lysosomal storage disorders, rare neurodegenerative diseases of childhood, microglial activation precedes and predicts where neurons will be lost, and bone marrow transplants help some children, pointing to the immune system as a driver of disease.",
             "Zebrafish larvae develop rapidly in a dish, allowing us to uncover the earliest disease-associated changes in nervous system formation and function. The optical transparency of the embryos also enables tracking of individual cell types in the brain. Importantly, because zebrafish are ideal for rapid CRISPR screens, we can test many disease-associated genes at once, from pediatric lysosomal storage disorders and neurodevelopmental conditions to Alzheimer’s disease. We then follow the strongest candidates into how microglia impact disease onset and progression.",
-        ], src="assets/movies/disease-pld3-loop.mp4", credit="Emilio Méndez Scolari", poster="assets/movies/disease-pld3-loop.jpg", labels=["Wild type", "Mutant"],
+        ], src="assets/movies/disease-pld3-v2.mp4", credit="Emilio Méndez Scolari", poster="assets/movies/disease-pld3-v2.jpg", labels=["Wild type", "Mutant"],
            alt="Side-by-side time-lapse of the zebrafish larval brain: on the left, microglia in a wild-type larva move rapidly; on the right, microglia in a mutant larva are rounded and stationary",
            caption="Time-lapse imaging of the zebrafish larval brain, with neurons in magenta and microglia in cyan. In wild-type larvae (left), microglia rapidly survey their environment for any perturbation. In larvae carrying a mutation in an Alzheimer’s disease–associated gene (right), microglia are distended and abnormally rounded; they move little, remaining stationary while extending processes. Using patient-associated variants, we aim to reveal how this mutation, and the resulting disruption of microglial function, contributes to disease pathology."))
     evolution = direction(T["evolution"], "",
@@ -675,14 +679,11 @@ def build_team():
         links = [f'<a class="tag" href="mailto:{p["email"]}">Email</a>'] if p["email"] else []
         links += [f'<a class="tag" href="{u}">{l}</a>' for l, u in p["links"]]
         links_html = f'<div class="person-links">{" ".join(links)}</div>' if links else ""
-        bio = "\n".join(f"            <p>{b}</p>" for b in p["bio"])
-        cards.append(f"""        <article class="person" id="{p['id']}">
+        # Bios are kept in PEOPLE but no longer shown (Team page is photo, name, and title only).
+        cards.append(f"""        <article class="member" id="{p['id']}">
           <img src="{p['photo']}" alt="{p['name']}" loading="lazy">
-          <div>
-            <div class="role">{p['role']}</div>
-            <h3>{p['name']}</h3>
-{bio}
-          </div>
+          <h3>{p['name']}</h3>
+          <p class="member-role">{p['role']}</p>
         </article>""")
     body = f"""    <div class="page-head">
       <div class="wrap">
@@ -692,7 +693,7 @@ def build_team():
       </div>
     </div>
     <section style="padding-top:24px">
-      <div class="wrap people">
+      <div class="wrap team-grid">
 {chr(10).join(cards)}
       </div>
     </section>
@@ -785,6 +786,44 @@ def build_resources():
          "Resources for trainees curated by the Iyer Lab: science communication, tools, career development, zebrafish resources, and outreach.",
          current="resources.html")
 
+# Lab-built tools: (title, description, link, link label, image or None, alt)
+TOOLS = [
+    ("Zebrafish ncRNA Browser",
+     "A browser for non-coding RNA genes in three zebrafish genome assemblies: GRCz11, GRCz12tu, and the AB strain. Pick a gene to see where it sits in the genome, its sequence, Cas9 guides and morpholinos to target it, its predicted secondary structure, its expression in single-cell data, and matching human ncRNAs.",
+     "ncrna/", "Open the browser", None, ""),
+]
+
+def build_tools():
+    cards = []
+    for title, desc, href, label, src, alt in TOOLS:
+        media = (f'<figure class="model-media"><img src="{src}" alt="{alt}" loading="lazy"></figure>' if src
+                 else '<figure class="model-media is-empty"><span>Screenshot</span></figure>')
+        cards.append(f"""          <article class="model tool">
+            {media}
+            <div class="model-body">
+              <h3>{title}</h3>
+              <p>{desc}</p>
+              <a class="more" href="{href}">{label}</a>
+            </div>
+          </article>""")
+    body = f"""    <div class="page-head">
+      <div class="wrap">
+        <span class="eyebrow">Tools</span>
+        <h1>Built <em>in our lab.</em></h1>
+        <p class="lede">Software, hardware, and protocols we developed for our own research and are glad to share.</p>
+      </div>
+    </div>
+    <section style="padding-top:24px">
+      <div class="wrap">
+        <div class="models">
+{chr(10).join(cards)}
+        </div>
+      </div>
+    </section>"""
+    page("tools.html", "Tools", body,
+         "Tools built by the Iyer Lab at Rice University, including a zebrafish ncRNA browser.",
+         current="tools.html")
+
 def build_join():
     body = """    <div class="page-head">
       <div class="wrap">
@@ -798,8 +837,8 @@ def build_join():
         <div>
           <h2 style="font-size:30px">How to join</h2>
           <ol class="steps">
-            <li><strong>Prospective undergraduate trainees:</strong> please fill out <a href="https://forms.gle/4mFBoCbiL1zuPfDh6">this form</a> to be considered for future openings.</li>
-            <li><strong>Rice graduate students:</strong> the Iyer Lab accepts rotation students from two graduate programs at Rice — <a href="https://biosciences.rice.edu/biochemistry-and-cell-biology-graduate-program">Biochemistry and Cell Biology (BCB)</a> and <a href="https://sspb.rice.edu/">Systems, Synthetic, and Physical Biology (SSPB)</a>. We do not admit students outside of these programs.</li>
+            <li><strong>Prospective graduate students:</strong> the Iyer Lab accepts rotation students from two graduate programs at Rice — <a href="https://biosciences.rice.edu/biochemistry-and-cell-biology-graduate-program">Biochemistry and Cell Biology (BCB)</a> and <a href="https://sspb.rice.edu/">Systems, Synthetic, and Physical Biology (SSPB)</a>. We do not admit students outside of these programs.</li>
+            <li><strong>Prospective undergraduate students:</strong> please fill out <a href="https://forms.gle/4mFBoCbiL1zuPfDh6">this form</a> to be considered for future openings. We only accept undergraduates from Rice, and typically welcome students starting in their sophomore year.</li>
             <li><strong>Everyone else:</strong> check back here for future opportunities to join our shoal!</li>
           </ol>
         </div>
@@ -820,6 +859,6 @@ def build_join():
          "Join the Iyer Lab at Rice University: information for prospective graduate students, rotation students, and trainees.",
          current="join.html")
 
-for fn in (build_index, build_research, build_pubs, build_team, build_news, build_resources, build_join):
+for fn in (build_index, build_research, build_pubs, build_tools, build_team, build_news, build_resources, build_join):
     fn()
 print("built", sorted(f for f in os.listdir(OUT) if f.endswith(".html")))

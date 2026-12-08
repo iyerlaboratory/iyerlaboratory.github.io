@@ -584,3 +584,8 @@ p, .lede, .serif-lede, .news-item h3, .card p { text-wrap: pretty; }
 .member h3 { font-family: var(--serif); font-size: 24px; font-size-adjust: 0.46; font-weight: 500; line-height: 1.2; color: var(--navy); margin: 0 0 4px; }
 .member-role { margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
 @media (max-width: 560px) { .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 18px; } .member h3 { font-size: 20px; } }
+
+/* ---------- Tools page ---------- */
+.tool .model-body { display: flex; flex-direction: column; flex: 1; }
+.tool .model-body p { margin-bottom: 18px; }
+.tool .more { margin-top: auto; }
