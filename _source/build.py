@@ -800,7 +800,7 @@ def build_resources():
 # Lab-built tools: (title, description, link, link label, image or None, alt)
 TOOLS = [
     ("Zebrafish ncRNA Browser",
-     "Our student Tomás Rodríguez Specker designed and built this browser for non-coding RNA genes in three zebrafish genome assemblies: GRCz11, GRCz12tu, and GRCz13ab. Pick a gene to see where it sits in the genome, its sequence, Cas9 guides and morpholinos to target it, its predicted secondary structure, its expression in single-cell data, and matching human ncRNAs.",
+     "Our student Tomás Rodríguez Specker designed and built this browser for non-coding RNAs (ncRNAs) in three zebrafish genome assemblies: GRCz11, GRCz12tu, and GRCz13ab. Search for an ncRNA by name, GeneID, or ZFIN ID to see where it sits in the genome, its sequence, Cas9 guides and morpholinos to target it, its predicted secondary structure, its expression in single-cell data, and matching human ncRNAs.",
      "ncrna/", "Open the browser", "assets/img/tools/ncrna-browser.jpg", "The Zebrafish ncRNA Browser showing a U4atac snRNA gene: its location on chromosome 11, links to NCBI, OMIM, and PubMed, and its neighboring genes"),
     ("3D-printed confocal dishes",
      "Our students Danny Dai and Brandon Martz designed these low-cost, 3D-printed dishes for live confocal imaging of zebrafish and cavefish larvae. Print files and assembly instructions will be shared here.",
