@@ -795,7 +795,7 @@ TOOLS = [
      "Our students Danny Dai and Brandon Martz designed these low-cost, 3D-printed dishes for live confocal imaging of zebrafish and cavefish larvae. Print files and assembly instructions will be shared here.",
      None, "", None, ""),
     ("Raspberry Pi camera setup",
-     "A low-cost Raspberry Pi camera rig for recording fish behavior, which we use with our learning maze. Parts list, setup steps, and software will be shared here.",
+     "Our student Brandon Martz built this low-cost Raspberry Pi camera rig for recording fish behavior, which we use with our learning maze. Parts list, setup steps, and software will be shared here.",
      None, "", None, ""),
 ]
 
