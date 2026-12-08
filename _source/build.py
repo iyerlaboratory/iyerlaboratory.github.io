@@ -792,7 +792,7 @@ TOOLS = [
      "Our student Tomás Rodríguez Specker designed and built this browser for non-coding RNA genes in three zebrafish genome assemblies: GRCz11, GRCz12tu, and the AB strain. Pick a gene to see where it sits in the genome, its sequence, Cas9 guides and morpholinos to target it, its predicted secondary structure, its expression in single-cell data, and matching human ncRNAs.",
      "ncrna/", "Open the browser", None, ""),
     ("3D-printed confocal dishes",
-     "Low-cost, 3D-printed dishes for live confocal imaging of zebrafish and cavefish larvae. Print files and assembly instructions will be shared here.",
+     "Our students Danny Dai and Brandon Martz designed these low-cost, 3D-printed dishes for live confocal imaging of zebrafish and cavefish larvae. Print files and assembly instructions will be shared here.",
      None, "", None, ""),
     ("Raspberry Pi camera setup",
      "A low-cost Raspberry Pi camera rig for recording fish behavior, which we use with our learning maze. Parts list, setup steps, and software will be shared here.",
