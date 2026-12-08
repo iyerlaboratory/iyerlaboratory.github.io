@@ -262,7 +262,7 @@ def page(filename, title, body, desc, current=None):
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&amp;family=Lato:ital,wght@0,400;0,700;0,900;1,400&amp;family=Patrick+Hand&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=16">
+  <link rel="stylesheet" href="assets/css/style.css?v=17">
   <script src="assets/js/site.js?v=4" defer></script>
 </head>
 <body>
@@ -791,6 +791,12 @@ TOOLS = [
     ("Zebrafish ncRNA Browser",
      "Our student Tomás Rodríguez Specker designed and built this browser for non-coding RNA genes in three zebrafish genome assemblies: GRCz11, GRCz12tu, and the AB strain. Pick a gene to see where it sits in the genome, its sequence, Cas9 guides and morpholinos to target it, its predicted secondary structure, its expression in single-cell data, and matching human ncRNAs.",
      "ncrna/", "Open the browser", None, ""),
+    ("3D-printed confocal dishes",
+     "Low-cost, 3D-printed dishes for live confocal imaging of zebrafish and cavefish larvae. Print files and assembly instructions will be shared here.",
+     None, "", None, ""),
+    ("Raspberry Pi camera setup",
+     "A low-cost Raspberry Pi camera rig for recording fish behavior, which we use with our learning maze. Parts list, setup steps, and software will be shared here.",
+     None, "", None, ""),
 ]
 
 def build_tools():
@@ -803,7 +809,7 @@ def build_tools():
             <div class="model-body">
               <h3>{title}</h3>
               <p>{desc}</p>
-              <a class="more" href="{href}">{label}</a>
+              {f'<a class="more" href="{href}">{label}</a>' if href else '<span class="soon">Coming soon</span>'}
             </div>
           </article>""")
     body = f"""    <div class="page-head">
