@@ -578,7 +578,7 @@ p, .lede, .serif-lede, .news-item h3, .card p { text-wrap: pretty; }
 .hero > .wrap { width: 100%; }
 
 /* ---------- Team page: photo grid, name and title only (2026-11-21) ---------- */
-.team-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 40px 24px; }
+.team-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 48px 32px; }
 .member { text-align: center; scroll-margin-top: 90px; }
 .member img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; border: 1px solid var(--line); background: var(--navy-soft); margin-bottom: 16px; }
 .member h3 { font-family: var(--serif); font-size: 24px; font-size-adjust: 0.46; font-weight: 500; line-height: 1.2; color: var(--navy); margin: 0 0 4px; }
@@ -593,3 +593,5 @@ p, .lede, .serif-lede, .news-item h3, .card p { text-wrap: pretty; }
 .member-honor { margin: 4px 0 0; font-family: var(--serif); font-style: italic; font-size: 17px; color: var(--navy); }
 .team-dog { display: flex; justify-content: center; margin-top: 56px; }
 .team-dog .member { width: 160px; }
+.team-grid .member img { max-width: 200px; }
+.team-dog .member { width: 200px; }
