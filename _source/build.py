@@ -264,7 +264,7 @@ def page(filename, title, body, desc, current=None):
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&amp;family=Lato:ital,wght@0,400;0,700;0,900;1,400&amp;family=Patrick+Hand&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=19">
+  <link rel="stylesheet" href="assets/css/style.css?v=20">
   <script src="assets/js/site.js?v=4" defer></script>
 </head>
 <body>
@@ -677,6 +677,7 @@ def build_pubs():
 
 def build_team():
     cards = []
+    dog = []
     for p in PEOPLE:
         links = [f'<a class="tag" href="mailto:{p["email"]}">Email</a>'] if p["email"] else []
         links += [f'<a class="tag" href="{u}">{l}</a>' for l, u in p["links"]]
@@ -687,6 +688,8 @@ def build_team():
           <h3>{p['name']}</h3>
           <p class="member-role">{p['role']}</p>{f'{chr(10)}          <p class="member-honor">{p["honor"]}</p>' if p.get("honor") else ""}
         </article>""")
+        if p["id"] == "arya":
+            dog.append(cards.pop())
     body = f"""    <div class="page-head">
       <div class="wrap">
         <span class="eyebrow">Team</span>
@@ -697,6 +700,9 @@ def build_team():
     <section style="padding-top:24px">
       <div class="wrap team-grid">
 {chr(10).join(cards)}
+      </div>
+      <div class="wrap team-dog">
+{chr(10).join(dog)}
       </div>
     </section>
     <section>
