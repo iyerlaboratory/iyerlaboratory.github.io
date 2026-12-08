@@ -35,6 +35,8 @@ PEOPLE = [
          email="em101@rice.edu", photo=img("2025/02/Emilio-Scolari-07-975x1030.jpg"), links=[],
          bio=["Emilio was born in Pirayú, a small city in the Paraguayan countryside. He earned his BSc in Biochemistry and MSc in Biological Chemical Sciences at the Facultad de Ciencias Químicas of the Universidad Nacional de Asunción (FCQ-UNA). His master’s research in the Biotechnology Department focused on engineering a recombinant M13 phage to carry an immunogenic peptide from the foot-and-mouth disease virus (FMDV) for vaccine development. He later studied the antiviral activity of natural extracts against HSV-1. Despite his strong interest in phage and virus research, his next goal was to pursue his passion for neuroscience. To achieve this goal, he obtained the Fulbright–CAL scholarship to pursue a PhD in the USA. In 2025, he joined the Iyer Laboratory as a PhD student in the Biochemistry and Cell Biology program within the BioSciences Department at Rice University.",
               "In his free time, he enjoys playing the electric guitar, watching movies, going to concerts, and engaging in sports such as running, soccer, biking, and hiking."]),
+    dict(id="bryson-gottschall", name="Bryson Gottschall", role="Graduate Student", joined="December 2026",
+         email=None, photo=img("team/bryson-gottschall.jpg"), links=[], bio=[]),
     dict(id="tanushree-chakraborty", name="Tanushree Chakraborty", role="Research Technician", joined="March 2026",
          email="tc180@rice.edu", photo=img("2026/03/Tanushree-1030x1030.jpg"), links=[],
          bio=["Tanushree grew up in West Bengal, India—a state renowned for its UNESCO-recognized Durga Puja festival celebrating the goddess Durga over ten days. She earned her B.Sc. in Biochemistry from the University of Calcutta and her M.Sc. in Biochemistry from Banaras Hindu University. At the Department of Biophysics and Structural Genomics, Saha Institute of Nuclear Physics (SINP), Kolkata, her research focused on identifying organelle-specific cancer biomarkers for early diagnosis.",
@@ -262,7 +264,7 @@ def page(filename, title, body, desc, current=None):
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&amp;family=Lato:ital,wght@0,400;0,700;0,900;1,400&amp;family=Patrick+Hand&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=18">
+  <link rel="stylesheet" href="assets/css/style.css?v=19">
   <script src="assets/js/site.js?v=4" defer></script>
 </head>
 <body>
