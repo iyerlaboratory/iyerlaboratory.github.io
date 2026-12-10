@@ -38,7 +38,7 @@ PEOPLE = [
     dict(id="bryson-gottschall", name="Bryson Gottschall", role="Graduate Student", joined="December 2026",
          email=None, photo=img("team/bryson-gottschall.jpg"), links=[], bio=[]),
     dict(id="tomas-rodriguez-specker", name="Tomás Rodríguez Specker", role="Graduate Student", honor="Fulbright Scholar", joined="", email=None, photo=img("team/tomas-rodriguez-specker.jpg"), links=[], bio=[]),
-    dict(id="danny-dai", name="Danny Dai", role="Graduate Student", joined="", email=None, photo="assets/img/team/placeholder.svg", links=[], bio=[]),
+    dict(id="danny-dai", name="Danny Dai", role="Graduate Student", joined="", email=None, photo=img("team/danny-dai.jpg"), links=[], bio=[]),
     dict(id="tanushree-chakraborty", name="Tanushree Chakraborty", role="Research Technician", joined="March 2026",
          email="tc180@rice.edu", photo=img("2026/03/Tanushree-1030x1030.jpg"), links=[],
          bio=["Tanushree grew up in West Bengal, India—a state renowned for its UNESCO-recognized Durga Puja festival celebrating the goddess Durga over ten days. She earned her B.Sc. in Biochemistry from the University of Calcutta and her M.Sc. in Biochemistry from Banaras Hindu University. At the Department of Biophysics and Structural Genomics, Saha Institute of Nuclear Physics (SINP), Kolkata, her research focused on identifying organelle-specific cancer biomarkers for early diagnosis.",
