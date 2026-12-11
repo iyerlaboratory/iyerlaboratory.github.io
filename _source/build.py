@@ -112,6 +112,7 @@ OTHER = [
 ]
 
 NEWS = [
+    dict(date='2026-11-26', tag='Celebration', text='Tomás, Emilio, and Harini have their own Thanksgiving celebration.', thumb='', full=''),
     dict(date='2026-11-16', tag='Celebration', text='Danny buys his first beer in Valhalla (where he is carded!), and we celebrate his 21st birthday with some delicious Chez Kobayashi Pastries.', thumb='', full=''),
     dict(date='2026-10-17', tag='Conference', text='Harini co-organizes the Aquatic Models of Human Disease conference at the Marine Biological Laboratory in Woods Hole. And it was a huge success!', thumb='', full=''),
     dict(date='2026-10-10', tag='Lab life', text='Tanushree organizes the Mantra Pearland Durga Puja, and we join her for a night of music, dance, and festive food.', thumb='', full=''),
