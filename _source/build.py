@@ -805,7 +805,7 @@ def build_resources():
 TOOLS = [
     ("Zebrafish ncRNA browser",
      "Our student Tomás Rodríguez Specker designed and built this browser for non-coding RNAs (ncRNAs) in three zebrafish genome assemblies: GRCz11, GRCz12tu, and GRCz13ab. Search for an ncRNA by name, GeneID, or ZFIN ID to see where it sits in the genome, its sequence, Cas9 guides and morpholinos to target it, its predicted secondary structure, its expression in single-cell data, and matching human ncRNAs.",
-     "ncrna/", "Open the browser", "assets/img/tools/ncrna-browser.jpg", "The Zebrafish ncRNA Browser showing a U4atac snRNA gene: its location on chromosome 11, links to NCBI, OMIM, and PubMed, and its neighboring genes"),
+     "https://iyerlaboratory.org/ncrna-browser/", "Open the browser", "assets/img/tools/ncrna-browser.jpg", "The Zebrafish ncRNA Browser showing a U4atac snRNA gene: its location on chromosome 11, links to NCBI, OMIM, and PubMed, and its neighboring genes"),
     ("<i>Astyanax</i> genome browser",
      "Our student Tomás Rodríguez Specker also built this browser for the Mexican tetra, which compares the Río Choy surface fish genome (AstMex3) with three cavefish genomes (Molino, Tinaja, and Pachón). Search for any of nearly 26,000 protein-coding genes to see where surface fish and cavefish differ, and to design PCR primers and CRISPR guides in sequence shared by all four.",
      "https://iyerlaboratory.org/Astyanax-genome-repository/", "Open the browser", "assets/img/tools/astyanax-browser.jpg", "The Astyanax genome browser showing the oca2 gene: its position on chromosome 5, the number of exonic differences in each cavefish genome, and its neighboring genes"),
