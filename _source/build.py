@@ -807,7 +807,7 @@ TOOLS = [
      "ncrna/", "Open the browser", "assets/img/tools/ncrna-browser.jpg", "The Zebrafish ncRNA Browser showing a U4atac snRNA gene: its location on chromosome 11, links to NCBI, OMIM, and PubMed, and its neighboring genes"),
     ("<i>Astyanax</i> genome browser",
      "Our student Tomás Rodríguez Specker also built this browser for the Mexican tetra, which compares the Río Choy surface fish genome (AstMex3) with three cavefish genomes (Molino, Tinaja, and Pachón). Search for any of nearly 26,000 protein-coding genes to see where surface fish and cavefish differ, and to design PCR primers and CRISPR guides in sequence shared by all four.",
-     "astyanax/", "Open the browser", "assets/img/tools/astyanax-browser.jpg", "The Astyanax genome browser showing the oca2 gene: its position on chromosome 5, the number of exonic differences in each cavefish genome, and its neighboring genes"),
+     "https://iyerlaboratory.org/Astyanax-genome-repository/", "Open the browser", "assets/img/tools/astyanax-browser.jpg", "The Astyanax genome browser showing the oca2 gene: its position on chromosome 5, the number of exonic differences in each cavefish genome, and its neighboring genes"),
     ("3D-printed confocal dishes",
      "Our students Danny Dai and Brandon Martz designed these low-cost, 3D-printed dishes for live confocal imaging of zebrafish and cavefish larvae. Print files and assembly instructions will be shared here.",
      None, "", None, ""),
