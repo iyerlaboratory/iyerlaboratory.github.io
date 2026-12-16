@@ -593,5 +593,5 @@ p, .lede, .serif-lede, .news-item h3, .card p { text-wrap: pretty; }
 .member-honor { margin: 4px 0 0; font-family: var(--serif); font-style: italic; font-size: 17px; color: var(--navy); }
 .team-dog { display: flex; justify-content: center; margin-top: 56px; }
 .team-dog .member { width: 160px; }
-.team-grid .member img { max-width: 200px; }
+.team-grid .member img { max-width: 200px; margin-left: auto; margin-right: auto; }
 .team-dog .member { width: 200px; }
